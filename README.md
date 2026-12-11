@@ -107,7 +107,7 @@ To create a simple, smart, and engaging financial experience that helps young us
 
 ## 📁 Project Files
 
-- **Figma Design & Prototype:** [Wazen – Figma](https://www.figma.com/design/iZKl5pA2VQM7BWTaL2ZDiG/Website?node-id=232-1644&t=0N0HbE3XYsSs6iMB-1)
+- **Figma Design & Prototype:** [Wazen – Figma]https://www.figma.com/design/MiLVpBrBaMaV0lVLD7cswT/Untitled?node-id=0-1&p=f&t=Ltl41xK97cZYhPjS-0
 ---
 
 ## 👥 Roles & Responsibilities
