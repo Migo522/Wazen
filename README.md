@@ -32,13 +32,23 @@ Wazen is a UI/UX design concept and interactive prototype. It is not a productio
 
 **Basmala Ibrahim Ahmed**
 
+
+
 **Maged Mohsen Lotfy**
+
+
 
 **Abdalrahaman Mohamed Elkholy**
 
+
+
 **Menna Nabil Ali**
 
+
+
 **Roaa Yasser Mohamed**
+
+
 
 **Shaimaa Abd El Halim Abd El Fatah**
 
@@ -200,7 +210,43 @@ To create a simple, smart, and engaging financial experience that helps young us
 
 
 
-The project was developed collaboratively by all team members. The team contributed to research, UX planning, UI design, prototyping, presentation, and review.
+The project was developed collaboratively by all team members. The following responsibilities describe each member's main contribution to the application screens:
+
+
+
+### Screen Design Contributions
+
+
+
+**Basmala Ibrahim Ahmed:** Designed the main application screens.
+
+
+
+**Maged Mohsen Lotfy:** Designed the login and sign-up screens.
+
+
+
+**Menna Nabil Ali:** Designed the financial goals screens.
+
+
+
+**Roaa Yasser Mohamed:** Designed the profile screens.
+
+
+
+**Shaimaa Abd El Halim Abd El Fatah:** Designed the digital money circles screens.
+
+
+
+**Abdalrahaman Mohamed Elkholy:** Designed the budgeting screens.
+
+
+
+### Prototype Contribution
+
+
+
+The interactive prototype was created collaboratively by **Maged Mohsen Lotfy** and **Basmala Ibrahim Ahmed**.
 
 
 
