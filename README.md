@@ -210,7 +210,7 @@ To create a simple, smart, and engaging financial experience that helps young us
 
 
 
-The project was developed collaboratively by all team members. The following responsibilities describe each member's main contribution to the application screens:
+The project was developed collaboratively by all team members. The following responsibilities describe each member's main contribution to the project:
 
 
 
@@ -247,6 +247,30 @@ The project was developed collaboratively by all team members. The following res
 
 
 The interactive prototype was created collaboratively by **Maged Mohsen Lotfy** and **Basmala Ibrahim Ahmed**.
+
+
+
+### Presentation Contribution
+
+
+
+The project presentation was created collaboratively by **Basmala Ibrahim Ahmed**, **Maged Mohsen Lotfy**, and **Abdalrahaman Mohamed Elkholy**.
+
+
+
+### Video Contribution
+
+
+
+The project videos were created by **Basmala Ibrahim Ahmed**.
+
+
+
+### Website and UX Contribution
+
+
+
+The website and the UX work were developed collaboratively by all team members.
 
 
 
